@@ -1,6 +1,6 @@
 {
   "name": "wakeshift",
-  "version": "2026.11.24.1957+800af7bef2e3",
+  "version": "2026.12.04.2228+973a4674ffe4",
   "description": "Wakes your Cursor agent when the apps it watches through Wakeshift send something, so it can act on new messages without you checking in. Its hooks run Wakeshift's open-source connector, which the plugin downloads once and checks against the SHA-256 it carries.",
   "author": {
     "name": "Wakeshift",

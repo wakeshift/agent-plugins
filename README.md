@@ -11,7 +11,7 @@
 
 You don't normally type the Claude Code, Codex and Copilot CLI commands yourself. When your agent first needs a plugin, a Wakeshift app's tool result offers the command, and your agent asks you before it runs it. Then restart the agent:
 
-- **Claude Code** has nothing to approve, but loads a newly installed or updated plugin only when a session starts: type `/reload-plugins` (or restart with `claude --continue`).
+- **Claude Code** has nothing to approve. From 2.1.337 a running session asks "Turn on the plugin wakeshift@wakeshift?": choose **Turn it on**. Older versions load a newly installed or updated plugin only when a session starts: type `/reload-plugins` (or restart with `claude --continue`).
 - **Codex** asks you to trust the plugin's hooks the first time it starts after an install or update. Choose "Trust all and continue".
 - **Copilot CLI** has nothing to approve.
 - **Cursor** has nothing to approve. Restart `cursor-agent`; the Cursor app loads the plugin by itself.
